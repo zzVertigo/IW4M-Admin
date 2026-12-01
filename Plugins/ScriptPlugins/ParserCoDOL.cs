@@ -48,6 +48,10 @@ public class ParserCoDOL : IParserDefinition
         rcon.DefaultRConPort = 28960;
         rcon.FloodProtectInterval = 150;
 
+        // C1 has no net_ip dvar (the server binds what codol host passes on its command line);
+        // "localhost" makes IW4MAdmin use the address it was configured with
+        rcon.DefaultDvarValues["net_ip"] = "localhost";
+
         eventParser.Configuration.GameDirectory = "main";
         eventParser.Configuration.GuidNumberStyle = NumberStyles.HexNumber;
 
