@@ -52,7 +52,8 @@ public class ServerBannerPlugin : IPluginV2
         ["csgo"] = (null, ColorLeft),
         ["h2m"] = (null, ColorLeft),
         ["iw7"] = (null, ColorLeft),
-        ["s2"] = (null, ColorLeft)
+        ["s2"] = (null, ColorLeft),
+        ["codol"] = (null, null)
     };
 
     // listenAddress -> country code (or LocationPending while a lookup is in flight)

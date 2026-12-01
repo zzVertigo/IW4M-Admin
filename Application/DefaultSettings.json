@@ -885,6 +885,87 @@
           "Alias": "Zombies"
         }
       ]
+    },
+    {
+      "Game": "CODOL",
+      "Gametypes": [
+        {
+          "Name": "dm",
+          "Alias": "Free for All"
+        },
+        {
+          "Name": "war",
+          "Alias": "Team Deathmatch"
+        },
+        {
+          "Name": "sd",
+          "Alias": "Search and Destroy"
+        },
+        {
+          "Name": "sab",
+          "Alias": "Sabotage"
+        },
+        {
+          "Name": "dd",
+          "Alias": "Demolition"
+        },
+        {
+          "Name": "dom",
+          "Alias": "Domination"
+        },
+        {
+          "Name": "koth",
+          "Alias": "Headquarters"
+        },
+        {
+          "Name": "ctf",
+          "Alias": "Capture the Flag"
+        },
+        {
+          "Name": "oneflag",
+          "Alias": "One Flag CTF"
+        },
+        {
+          "Name": "conf",
+          "Alias": "Kill Confirmed"
+        },
+        {
+          "Name": "infect",
+          "Alias": "Infected"
+        },
+        {
+          "Name": "gun",
+          "Alias": "Gun Game"
+        },
+        {
+          "Name": "oic",
+          "Alias": "One in the Chamber"
+        },
+        {
+          "Name": "shrp",
+          "Alias": "Sharpshooter"
+        },
+        {
+          "Name": "arena",
+          "Alias": "Arena"
+        },
+        {
+          "Name": "vip",
+          "Alias": "VIP"
+        },
+        {
+          "Name": "gtnw",
+          "Alias": "Global Thermonuclear War"
+        },
+        {
+          "Name": "combat",
+          "Alias": "Combat Training"
+        },
+        {
+          "Name": "zm",
+          "Alias": "Zombies"
+        }
+      ]
     }
   ],
   "Maps": [
@@ -3107,6 +3188,159 @@
         {
           "Alias": "Crimean Mountains",
           "Name": "mp_mountain_dogfight"
+        }
+      ]
+    },
+    {
+      "Game": "CODOL",
+      "Maps": [
+        {
+          "Alias": "Carnival",
+          "Name": "mp_abandon_sh"
+        },
+        {
+          "Alias": "Monkey King Carnival",
+          "Name": "mp_abandon_sh_mk"
+        },
+        {
+          "Alias": "Afghan",
+          "Name": "mp_afghan"
+        },
+        {
+          "Alias": "Ambush",
+          "Name": "mp_ambush_sh"
+        },
+        {
+          "Alias": "Bloc",
+          "Name": "mp_bloc_sh"
+        },
+        {
+          "Alias": "Bog",
+          "Name": "mp_bog_sh"
+        },
+        {
+          "Alias": "Derail",
+          "Name": "mp_brl_derail"
+        },
+        {
+          "Alias": "Wet Work",
+          "Name": "mp_cargoship_sh"
+        },
+        {
+          "Alias": "Monastery",
+          "Name": "mp_cha_quad"
+        },
+        {
+          "Alias": "Crash",
+          "Name": "mp_crash_tropical"
+        },
+        {
+          "Alias": "Crossfire",
+          "Name": "mp_cross_fire"
+        },
+        {
+          "Alias": "Dome",
+          "Name": "mp_dome"
+        },
+        {
+          "Alias": "Estate",
+          "Name": "mp_estate_tropical"
+        },
+        {
+          "Alias": "Favela",
+          "Name": "mp_fav_tropical"
+        },
+        {
+          "Alias": "Firing Range",
+          "Name": "mp_firingrange"
+        },
+        {
+          "Alias": "Hardhat",
+          "Name": "mp_hardhat_sh"
+        },
+        {
+          "Alias": "Highrise",
+          "Name": "mp_highrise"
+        },
+        {
+          "Alias": "Hunger",
+          "Name": "mp_hunger"
+        },
+        {
+          "Alias": "Killhouse",
+          "Name": "mp_killhouse_sh"
+        },
+        {
+          "Alias": "Oasis",
+          "Name": "mp_mideast"
+        },
+        {
+          "Alias": "Nuketown",
+          "Name": "mp_nuked"
+        },
+        {
+          "Alias": "Overgrown",
+          "Name": "mp_overgrown"
+        },
+        {
+          "Alias": "Qadeem",
+          "Name": "mp_qadeem_sh"
+        },
+        {
+          "Alias": "Rust",
+          "Name": "mp_rust"
+        },
+        {
+          "Alias": "Rust (Long)",
+          "Name": "mp_rust_long"
+        },
+        {
+          "Alias": "Royal Garden",
+          "Name": "mp_sd_jardin"
+        },
+        {
+          "Alias": "Seatown",
+          "Name": "mp_seatown"
+        },
+        {
+          "Alias": "Shipment",
+          "Name": "mp_shipment"
+        },
+        {
+          "Alias": "Shipment (Long)",
+          "Name": "mp_shipment_long"
+        },
+        {
+          "Alias": "Storm",
+          "Name": "mp_storm_spring"
+        },
+        {
+          "Alias": "Strike",
+          "Name": "mp_strike_sh"
+        },
+        {
+          "Alias": "Sub Base",
+          "Name": "mp_subbase_sh"
+        },
+        {
+          "Alias": "Terminal",
+          "Name": "mp_terminal_cls"
+        },
+        {
+          "Alias": "Underpass",
+          "Name": "mp_underpass"
+        },
+        {
+          "Alias": "Vacant",
+          "Name": "mp_vacant"
+        },
+        {
+          "Alias": "Prototype",
+          "Name": "zm_prototype_sh"
+        },
+        {
+          "Alias": "Asylum",
+          "Name": "zm_asylum_sh"
         }
       ]
     }

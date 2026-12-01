@@ -476,6 +476,11 @@ namespace SharedLibraryCore
                 return Game.UKN;
             }
 
+            if (gameName.Contains("CoDOL"))
+            {
+                return Game.CODOL;
+            }
+
             if (gameName.Contains("IW4"))
             {
                 return Game.IW4;
